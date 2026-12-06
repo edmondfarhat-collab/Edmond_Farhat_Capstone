@@ -1,6 +1,9 @@
-# AI-Driven Alpha Generation: Predicting Short-Term Stock Returns Using Machine Learning
+# Does Machine Learning Improve Short-Term Stock Selection After Trading Costs?
+*Evidence from US Technology Stocks, 2022–2025*
 
 **Edmond Youssef Farhat** | AI for Finance, MiF AG-1 | Individual capstone, Type A (Free Application)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/edmondfarhat-collab/Edmond_Farhat_Capstone/blob/main/Farhat_Edmond_Capstone_Code.ipynb)
 
 This repository contains the notebook that produces every result, table and figure in the capstone manuscript.
 
@@ -22,7 +25,7 @@ No model ranked stocks better than chance (all rank ICs negative, none significa
 
 ## How to run
 
-**Option 1: Google Colab.** Open the notebook in Colab and choose *Runtime → Run all*. Missing packages install automatically.
+**Option 1: Google Colab.** Click the *Open in Colab* button above and choose *Runtime → Run all* (accept the "not authored by Google" warning). Missing packages install automatically.
 
 **Option 2: VS Code (or Jupyter) on your own computer**
 1. Install Python 3.10+ and, in VS Code, the **Python** and **Jupyter** extensions (Microsoft).
