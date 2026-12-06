@@ -1,0 +1,9 @@
+# Python 3.10 or newer. Versions used for the reported results:
+# pandas 3.0.5, numpy 2.5.3, scikit-learn 1.9.1, xgboost 3.4.1, yfinance 1.8.0 (Python 3.13)
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+yfinance>=0.2.40
+matplotlib>=3.7
+ipykernel>=6.0
